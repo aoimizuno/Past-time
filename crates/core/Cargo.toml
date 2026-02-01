@@ -8,6 +8,7 @@ license.workspace = true
 tokio = { workspace = true, features = ["sync"] }
 tracing = { workspace = true }
 little-agent-model = { workspace = true }
+little-agent-actor = { workspace = true }
 
 [dev-dependencies]
 tokio = { workspace = true, features = ["macros", "rt"] }
